@@ -1,0 +1,19 @@
+bench.elf  :
+section               size        addr
+.isr_vector            588   134217728
+.text                14936   134218316
+.rodata             253608   134233252
+.ARM.extab               0   134486860
+.ARM                     0   134486860
+.preinit_array           0   134486860
+.init_array              4   134486860
+.fini_array              4   134486864
+.data                   92   536870912
+.bss                 18248   536871004
+._user_heap_stack     1540   536889252
+.ARM.attributes         54           0
+.comment                67           0
+.debug_frame           988           0
+Total               290129
+
+
