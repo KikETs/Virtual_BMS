@@ -1,6 +1,6 @@
-# Virtual BMS for series LFP packs: code, registration log and results (paper 1)
+# Virtual BMS for series lithium iron phosphate packs: code, registration log and results (paper 1)
 
-This release accompanies the paper *A virtual battery management system for series LFP packs: preregistered
+This release accompanies the paper *A virtual battery management system for series lithium iron phosphate packs: preregistered
 evaluation of joint cell-state estimation, decision errors and microcontroller cost* (Younggyu Kim).
 It contains everything behind the tables and figures of the paper and its supplementary material, except the public
 data sets, which must be obtained from their original repositories.
