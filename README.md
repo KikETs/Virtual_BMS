@@ -5,8 +5,8 @@ evaluation of joint cell-state estimation, decision errors and microcontroller c
 It contains everything behind the tables and figures of the paper and its supplementary material, except the public
 data sets, which must be obtained from their original repositories.
 
-Zenodo record (code, registration log, results and generated packs): https://doi.org/10.5281/zenodo.24880752
-(version 1.0; the DOI 10.5281/zenodo.24880751 always resolves to the latest version).
+Zenodo record (code, registration log, results and generated packs): https://doi.org/10.5281/zenodo.24882872
+(version 1.1; the DOI 10.5281/zenodo.24880751 always resolves to the latest version).
 
 ## Where the files are
 
